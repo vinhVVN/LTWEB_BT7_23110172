@@ -149,4 +149,11 @@ public class VideoController {
         }
         return new ModelAndView("redirect:/admin/videos", model);
     }
+    
+    @GetMapping("/ajax")
+    public String listAjax(ModelMap model) {
+        model.addAttribute("categories", categoryService.findAll());
+        return "views/admin/videos/list_ajax";
+    }
+    
 }

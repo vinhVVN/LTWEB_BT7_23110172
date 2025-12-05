@@ -18,7 +18,7 @@
                     </div>
                     <div class="card-body p-4">
                         
-                        <form th:action="@{/admin/categories/saveOrUpdate}" method="post" enctype="multipart/form-data" th:object="${categoryModel}">
+                        <form th:action="@{/admin/categories/saveOrUpdate}" method="post" enctype="multipart/form-data" th:object="${category}">
                             <input type="hidden" th:field="*{isEdit}">
                             <input type="hidden" th:if="*{isEdit}" th:field="*{categoryId}">
 

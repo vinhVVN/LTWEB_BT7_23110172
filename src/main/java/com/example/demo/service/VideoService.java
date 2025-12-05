@@ -22,5 +22,8 @@ public interface VideoService {
 	<S extends Video> S save(S entity);
 
 	List<Video> findByTitleContaining(String title);
-
+	
+	Page<Video> findByTitleContaining(String title, Pageable pageable);
+    Page<Video> findAll(Pageable pageable);
+	
 }

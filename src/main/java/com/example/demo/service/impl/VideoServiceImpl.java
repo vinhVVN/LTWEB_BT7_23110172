@@ -42,6 +42,16 @@ public class VideoServiceImpl implements VideoService{
 	public void deleteById(String id) {
 		videoRepository.deleteById(id);
 	}
+
+	@Override
+	public Page<Video> findByTitleContaining(String title, Pageable pageable) {
+		return videoRepository.findByTitleContaining(title, pageable);
+	}
+
+	@Override
+	public Page<Video> findAll(Pageable pageable) {
+		return videoRepository.findAll(pageable);
+	}
 	
 	
 	
